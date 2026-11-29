@@ -21,10 +21,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -49,10 +49,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -77,10 +77,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -105,10 +105,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -133,10 +133,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -161,10 +161,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -189,10 +189,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -218,10 +218,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-27T13:10:50Z",
-            "open_issues": 488,
+            "open_issues": 492,
             "owner": "github",
             "repo": "github-mcp-server",
-            "stars": 34807,
+            "stars": 34816,
             "topics": [
               "github",
               "mcp",
@@ -246,7 +246,7 @@
             "open_issues": 277,
             "owner": "apify",
             "repo": "apify-mcp-server",
-            "stars": 18200,
+            "stars": 18316,
             "topics": [
               "agents",
               "ai",
@@ -272,7 +272,7 @@
             "open_issues": 8,
             "owner": "21st-dev",
             "repo": "magic-mcp",
-            "stars": 6685,
+            "stars": 6693,
             "topics": [
               "21st",
               "claude",
@@ -299,10 +299,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-10-29T16:10:22Z",
-            "open_issues": 218,
+            "open_issues": 220,
             "owner": "makenotion",
             "repo": "notion-mcp-server",
-            "stars": 4729,
+            "stars": 4728,
             "topics": []
           },
           "first_seen": "2026-08-29T01:55:10.167Z"
@@ -323,7 +323,7 @@
             "open_issues": 63,
             "owner": "cloudflare",
             "repo": "mcp-server-cloudflare",
-            "stars": 4499,
+            "stars": 4501,
             "topics": []
           },
           "first_seen": "2026-08-29T01:55:10.167Z"
@@ -586,11 +586,11 @@
             "id": 947349598,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T18:44:55Z",
-            "open_issues": 387,
+            "last_commit": "2026-11-28T19:15:50Z",
+            "open_issues": 384,
             "owner": "stacklok",
             "repo": "toolhive",
-            "stars": 2357,
+            "stars": 2359,
             "topics": [
               "ai",
               "ai-security",
@@ -755,7 +755,7 @@
             "open_issues": 10,
             "owner": "wong2",
             "repo": "mcp-cli",
-            "stars": 447,
+            "stars": 446,
             "topics": []
           },
           "first_seen": "2026-08-29T01:55:10.167Z"
@@ -796,10 +796,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -817,10 +817,10 @@
                 "language": "Go",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-27T14:41:17Z",
-                "open_issues": 132,
+                "open_issues": 133,
                 "owner": "mickael-kerjean",
                 "repo": "filestash",
-                "stars": 14932,
+                "stars": 14936,
                 "topics": [
                   "archiving",
                   "azure",
@@ -994,10 +994,10 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T23:31:46Z",
-                "open_issues": 203,
+                "open_issues": 208,
                 "owner": "superradcompany",
                 "repo": "microsandbox",
-                "stars": 9245,
+                "stars": 9255,
                 "topics": [
                   "agents",
                   "docker",
@@ -1088,10 +1088,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -1109,10 +1109,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -1130,10 +1130,10 @@
                 "language": "Go",
                 "license": "MIT",
                 "last_commit": "2026-11-27T13:10:50Z",
-                "open_issues": 488,
+                "open_issues": 492,
                 "owner": "github",
                 "repo": "github-mcp-server",
-                "stars": 34807,
+                "stars": 34816,
                 "topics": [
                   "github",
                   "mcp",
@@ -1212,10 +1212,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -1232,11 +1232,11 @@
                 "id": 959449065,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T14:02:15Z",
-                "open_issues": 4,
+                "last_commit": "2026-11-28T22:52:22Z",
+                "open_issues": 5,
                 "owner": "Softeria",
                 "repo": "ms-365-mcp-server",
-                "stars": 1175,
+                "stars": 1176,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -1289,10 +1289,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -1310,10 +1310,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -1334,7 +1334,7 @@
                 "open_issues": 0,
                 "owner": "haris-musa",
                 "repo": "excel-mcp-server",
-                "stars": 4328,
+                "stars": 4378,
                 "topics": [
                   "ai",
                   "automation",
@@ -1372,7 +1372,7 @@
                 "id": 897308110,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T14:56:26Z",
+                "last_commit": "2026-11-28T23:39:11Z",
                 "open_issues": 63,
                 "owner": "qdrant",
                 "repo": "mcp-server-qdrant",
@@ -1436,7 +1436,7 @@
                 "open_issues": 67,
                 "owner": "neondatabase",
                 "repo": "mcp-server-neon",
-                "stars": 668,
+                "stars": 666,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -1454,7 +1454,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-27T13:01:28Z",
-                "open_issues": 5,
+                "open_issues": 7,
                 "owner": "redis",
                 "repo": "mcp-redis",
                 "stars": 644,
@@ -1752,10 +1752,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-23T01:41:07Z",
-                "open_issues": 273,
+                "open_issues": 277,
                 "owner": "sooperset",
                 "repo": "mcp-atlassian",
-                "stars": 6166,
+                "stars": 6167,
                 "topics": [
                   "atlassian",
                   "confluence",
@@ -1781,7 +1781,7 @@
                 "open_issues": 95,
                 "owner": "korotovsky",
                 "repo": "slack-mcp-server",
-                "stars": 1906,
+                "stars": 1905,
                 "topics": [
                   "assistants",
                   "govslack",
@@ -1928,10 +1928,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -2074,10 +2074,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -2095,10 +2095,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -2116,10 +2116,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -2140,7 +2140,7 @@
                 "open_issues": 277,
                 "owner": "apify",
                 "repo": "apify-mcp-server",
-                "stars": 18200,
+                "stars": 18316,
                 "topics": [
                   "agents",
                   "ai",
@@ -2166,7 +2166,7 @@
                 "open_issues": 50,
                 "owner": "executeautomation",
                 "repo": "mcp-playwright",
-                "stars": 5683,
+                "stars": 5682,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -2187,7 +2187,7 @@
                 "open_issues": 9,
                 "owner": "exa-labs",
                 "repo": "exa-mcp-server",
-                "stars": 5274,
+                "stars": 5275,
                 "topics": [
                   "code-search",
                   "codesearch",
@@ -2217,7 +2217,7 @@
                 "open_issues": 9,
                 "owner": "blazickjp",
                 "repo": "arxiv-mcp-server",
-                "stars": 3305,
+                "stars": 3307,
                 "topics": [
                   "ai",
                   "arxiv",
@@ -2337,7 +2337,7 @@
                 "open_issues": 7,
                 "owner": "damionrashford",
                 "repo": "RivalSearchMCP",
-                "stars": 141,
+                "stars": 142,
                 "topics": [
                   "agent-skills",
                   "ai-agent",
@@ -2622,10 +2622,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 29,
+                "open_issues": 33,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92300,
+                "stars": 92325,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -2646,7 +2646,7 @@
                 "open_issues": 19,
                 "owner": "jjsantos01",
                 "repo": "qgis_mcp",
-                "stars": 1165,
+                "stars": 1164,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -2820,7 +2820,7 @@
                 "open_issues": 101,
                 "owner": "MarkusPfundstein",
                 "repo": "mcp-obsidian",
-                "stars": 4555,
+                "stars": 4554,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -3034,7 +3034,7 @@
                 "open_issues": 63,
                 "owner": "cloudflare",
                 "repo": "mcp-server-cloudflare",
-                "stars": 4499,
+                "stars": 4501,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:10.167Z"
@@ -3131,10 +3131,10 @@
                 "language": "JavaScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T15:59:21Z",
-                "open_issues": 4803,
+                "open_issues": 4808,
                 "owner": "PipedreamHQ",
                 "repo": "pipedream",
-                "stars": 11805,
+                "stars": 11804,
                 "topics": [
                   "apis",
                   "automation",
@@ -3421,7 +3421,7 @@
                 "open_issues": 0,
                 "owner": "Seym0n",
                 "repo": "tiktok-mcp",
-                "stars": 210,
+                "stars": 209,
                 "topics": [
                   "mcp",
                   "tiktok",
@@ -3447,7 +3447,7 @@
                 "open_issues": 7,
                 "owner": "trypeggy",
                 "repo": "instagram_dm_mcp",
-                "stars": 192,
+                "stars": 191,
                 "topics": [
                   "ai",
                   "facebook",
@@ -3520,8 +3520,8 @@
                 "id": 1178782944,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-25T11:05:46Z",
-                "open_issues": 15,
+                "last_commit": "2026-11-28T23:08:44Z",
+                "open_issues": 16,
                 "owner": "socialneuron",
                 "repo": "mcp-server",
                 "stars": 5,
@@ -3557,11 +3557,11 @@
                 "id": 959123498,
                 "language": "C#",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T01:37:30Z",
-                "open_issues": 62,
+                "last_commit": "2026-11-28T20:00:47Z",
+                "open_issues": 63,
                 "owner": "IvanMurzak",
                 "repo": "Unity-MCP",
-                "stars": 4712,
+                "stars": 4716,
                 "topics": [
                   "ai",
                   "ai-integration",
@@ -3636,10 +3636,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-07-28T05:17:23Z",
-                "open_issues": 1249,
+                "open_issues": 1265,
                 "owner": "xpaysh",
                 "repo": "awesome-x402",
-                "stars": 309,
+                "stars": 308,
                 "topics": [
                   "agentic-economy",
                   "agentic-payment",
@@ -3851,7 +3851,7 @@
                 "open_issues": 9,
                 "owner": "blazickjp",
                 "repo": "arxiv-mcp-server",
-                "stars": 3305,
+                "stars": 3307,
                 "topics": [
                   "ai",
                   "arxiv",
@@ -3982,8 +3982,8 @@
                 "id": 993805781,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T13:16:05Z",
-                "open_issues": 5,
+                "last_commit": "2026-11-28T22:43:48Z",
+                "open_issues": 6,
                 "owner": "juspay",
                 "repo": "neurolink",
                 "stars": 167,
@@ -4233,11 +4233,11 @@
                 "id": 839037098,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T01:38:14Z",
-                "open_issues": 925,
+                "last_commit": "2026-11-28T23:54:45Z",
+                "open_issues": 905,
                 "owner": "mastra-ai",
                 "repo": "mastra",
-                "stars": 29863,
+                "stars": 29882,
                 "topics": [
                   "agents",
                   "ai",
@@ -4272,7 +4272,7 @@
                 "open_issues": 30,
                 "owner": "GLips",
                 "repo": "Figma-Context-MCP",
-                "stars": 16332,
+                "stars": 16334,
                 "topics": [
                   "ai",
                   "cursor",
@@ -4295,11 +4295,11 @@
                 "id": 996813130,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T10:41:58Z",
-                "open_issues": 14,
+                "last_commit": "2026-11-28T23:51:29Z",
+                "open_issues": 13,
                 "owner": "bgauryy",
                 "repo": "octocode",
-                "stars": 967,
+                "stars": 968,
                 "topics": [
                   "agent",
                   "ai",
@@ -4381,7 +4381,7 @@
                 "open_issues": 11,
                 "owner": "ai-dashboad",
                 "repo": "flutter-skill",
-                "stars": 414,
+                "stars": 415,
                 "topics": [
                   "ai",
                   "ai-testing",
@@ -4596,8 +4596,8 @@
                 "id": 467592928,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T14:12:54Z",
-                "open_issues": 21,
+                "last_commit": "2026-11-28T19:21:08Z",
+                "open_issues": 17,
                 "owner": "reflagcom",
                 "repo": "javascript",
                 "stars": 26,
@@ -4742,7 +4742,7 @@
                 "open_issues": 7,
                 "owner": "antvis",
                 "repo": "mcp-server-chart",
-                "stars": 4424,
+                "stars": 4423,
                 "topics": [
                   "antv",
                   "llm",
@@ -4908,10 +4908,10 @@
                 "language": "JavaScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T15:59:21Z",
-                "open_issues": 4803,
+                "open_issues": 4808,
                 "owner": "PipedreamHQ",
                 "repo": "pipedream",
-                "stars": 11805,
+                "stars": 11804,
                 "topics": [
                   "apis",
                   "automation",
@@ -4949,10 +4949,10 @@
                 "language": "Go",
                 "license": "MPL-2.0",
                 "last_commit": "2026-11-19T22:21:13Z",
-                "open_issues": 125,
+                "open_issues": 128,
                 "owner": "mcpjungle",
                 "repo": "MCPJungle",
-                "stars": 1641,
+                "stars": 1643,
                 "topics": [
                   "ai-agents",
                   "infrastructure",
@@ -5461,7 +5461,7 @@
             "open_issues": 8,
             "owner": "bytebase",
             "repo": "dbhub",
-            "stars": 4006,
+            "stars": 4015,
             "topics": [
               "agents",
               "ai",
@@ -5499,7 +5499,7 @@
             "id": 940574972,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T23:39:43Z",
+            "last_commit": "2026-11-28T17:21:00Z",
             "open_issues": 9,
             "owner": "minhalvp",
             "repo": "android-mcp-server",
@@ -5693,7 +5693,7 @@
             "open_issues": 4,
             "owner": "langmail",
             "repo": "caldav-mcp",
-            "stars": 115,
+            "stars": 116,
             "topics": [
               "caldav",
               "mcp",
@@ -5751,7 +5751,7 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-07-13T10:44:23Z",
-            "open_issues": 3,
+            "open_issues": 4,
             "owner": "yuna0x0",
             "repo": "anilist-mcp",
             "stars": 90,
@@ -6021,11 +6021,11 @@
             "id": 340547520,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T22:57:50Z",
-            "open_issues": 3046,
+            "last_commit": "2026-11-28T22:31:48Z",
+            "open_issues": 3048,
             "owner": "zed-industries",
             "repo": "zed",
-            "stars": 95862,
+            "stars": 95920,
             "topics": [
               "gpui",
               "rust-lang",
@@ -6047,11 +6047,11 @@
             "id": 644686905,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T03:39:02Z",
+            "last_commit": "2026-11-28T19:29:54Z",
             "open_issues": 858,
             "owner": "continuedev",
             "repo": "continue",
-            "stars": 36584,
+            "stars": 36590,
             "topics": [
               "agent",
               "ai",
@@ -6111,11 +6111,11 @@
             "id": 793795224,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T22:40:10Z",
-            "open_issues": 724,
+            "last_commit": "2026-11-28T02:49:44Z",
+            "open_issues": 722,
             "owner": "genkit-ai",
             "repo": "genkit",
-            "stars": 6631,
+            "stars": 6640,
             "topics": [
               "agents",
               "ai",
@@ -6244,7 +6244,7 @@
             "open_issues": 10,
             "owner": "wong2",
             "repo": "mcp-cli",
-            "stars": 447,
+            "stars": 446,
             "topics": []
           },
           "first_seen": "2026-08-29T01:55:10.167Z"
@@ -6265,7 +6265,7 @@
             "open_issues": 17,
             "owner": "dcSpark",
             "repo": "shinkai-local-ai-agents",
-            "stars": 437,
+            "stars": 438,
             "topics": [
               "ai-agents",
               "crypto-ai-agents",
@@ -6442,11 +6442,11 @@
             "id": 947349598,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T18:44:55Z",
-            "open_issues": 387,
+            "last_commit": "2026-11-28T19:15:50Z",
+            "open_issues": 384,
             "owner": "stacklok",
             "repo": "toolhive",
-            "stars": 2357,
+            "stars": 2359,
             "topics": [
               "ai",
               "ai-security",
@@ -6479,7 +6479,7 @@
             "open_issues": 29,
             "owner": "QuantGeekDev",
             "repo": "mcp-framework",
-            "stars": 1002,
+            "stars": 1011,
             "topics": [
               "anthropic",
               "claude",
@@ -6643,7 +6643,7 @@
             "open_issues": 1,
             "owner": "tersePrompts",
             "repo": "fastMCP4J",
-            "stars": 15,
+            "stars": 14,
             "topics": [
               "ai-agents",
               "annotations",
@@ -6664,7 +6664,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:41:00.024Z",
+    "last_updated": "2026-11-29T00:04:02.355Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Model Context Protocol (MCP) servers ",
@@ -6673,10 +6673,10 @@
       "language": null,
       "license": "Apache-2.0",
       "last_commit": "2026-11-13T12:52:02Z",
-      "open_issues": 783,
+      "open_issues": 792,
       "owner": "YuzeHao2023",
       "repo": "Awesome-MCP-Servers",
-      "stars": 1095,
+      "stars": 1096,
       "topics": [
         "awesome",
         "awesome-list",
