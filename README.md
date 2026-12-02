@@ -130,19 +130,19 @@ Legend:
 These are example/reference servers and core SDK examples demonstrating MCP features.
 
 * Everything (Reference / test server with prompts, resources, and tools)
-  * <https://github.com/modelcontextprotocol/servers/blob/main/src/everything> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
+  * <https://github.com/modelcontextprotocol/servers/blob/main/src/everything> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
 * Fetch
-  * <https://github.com/modelcontextprotocol/servers/tree/main/src/fetch> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
+  * <https://github.com/modelcontextprotocol/servers/tree/main/src/fetch> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
 * Filesystem
-  * <https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
+  * <https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
 * Git
-  * <https://github.com/modelcontextprotocol/servers/tree/main/src/git> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
+  * <https://github.com/modelcontextprotocol/servers/tree/main/src/git> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
 * Memory
-  * <https://github.com/modelcontextprotocol/servers/tree/main/src/memory> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
+  * <https://github.com/modelcontextprotocol/servers/tree/main/src/memory> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
 * Sequential Thinking
-  * <https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
+  * <https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
 * Time
-  * <https://github.com/modelcontextprotocol/servers/blob/main/src/time> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
+  * <https://github.com/modelcontextprotocol/servers/blob/main/src/time> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
 
 ***
 
@@ -150,15 +150,15 @@ These are example/reference servers and core SDK examples demonstrating MCP feat
 
 Official integrations are maintained by companies building production-ready MCP servers for their platforms. (Marked with ⭐ when present)
 
-* GitHub — <https://github.com/github/github-mcp-server> ⭐ 34,886 | 🐛 501 | 🌐 Go | 📅 2026-12-01 (official)
-* Apify Actors — <https://github.com/apify/actors-mcp-server> ⭐ 18,672 | 🐛 285 | 🌐 TypeScript | 📅 2026-12-01
-* 21st.dev Magic — <https://github.com/21st-dev/magic-mcp> ⭐ 6,703 | 🐛 9 | 🌐 TypeScript | 📅 2026-09-09
-* Notion — <https://github.com/makenotion/notion-mcp> ⭐ 4,735 | 🐛 220 | 🌐 TypeScript | 📅 2026-10-29 (official)
-* Cloudflare — <https://github.com/cloudflare/mcp-server-cloudflare> ⭐ 4,505 | 🐛 64 | 🌐 TypeScript | 📅 2026-10-22 (⭐)
-* Stripe — <https://github.com/stripe/agent-toolkit/tree/main> ⭐ 2,103 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-25 (⭐)
+* GitHub — <https://github.com/github/github-mcp-server> ⭐ 34,918 | 🐛 503 | 🌐 Go | 📅 2026-12-02 (official)
+* Apify Actors — <https://github.com/apify/actors-mcp-server> ⭐ 18,920 | 🐛 274 | 🌐 TypeScript | 📅 2026-12-02
+* 21st.dev Magic — <https://github.com/21st-dev/magic-mcp> ⭐ 6,716 | 🐛 9 | 🌐 TypeScript | 📅 2026-09-09
+* Notion — <https://github.com/makenotion/notion-mcp> ⭐ 4,738 | 🐛 220 | 🌐 TypeScript | 📅 2026-10-29 (official)
+* Cloudflare — <https://github.com/cloudflare/mcp-server-cloudflare> ⭐ 4,508 | 🐛 64 | 🌐 TypeScript | 📅 2026-10-22 (⭐)
+* Stripe — <https://github.com/stripe/agent-toolkit/tree/main> ⭐ 2,108 | 🐛 37 | 🌐 JavaScript | 📅 2026-12-01 (⭐)
 * PayPal — <https://github.com/paypal/agent-toolkit/tree/main> ⭐ 201 | 🐛 53 | 🌐 TypeScript | 📅 2026-09-01 (⭐)
 * AlibabaCloud DevOps MCP — <https://github.com/aliyun/alibabacloud-devops-mcp-server> ⭐ 190 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-13
-* AgentQL — <https://github.com/tinyfish-io/agentql-mcp> ⭐ 185 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-21
+* AgentQL — <https://github.com/tinyfish-io/agentql-mcp> ⭐ 185 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-01
 * AgentRPC — <https://github.com/agentrpc/agentrpc> ⭐ 135 | 🐛 22 | 🌐 TypeScript | 📅 2026-06-22
 * Box — <https://github.com/box-community/mcp-server-box> ⚠️ Archived (⭐)
 * Tinybird — <https://github.com/tinybirdco/mcp-tinybird> ⚠️ Archived (⭐)
@@ -179,8 +179,8 @@ Helpful utilities to discover, install, manage, and work with MCP servers.
 
 Server Managers:
 
-* ToolHive — Lightweight utility to simplify deployment & management — <https://github.com/StacklokLabs/toolhive> ⭐ 2,364 | 🐛 343 | 🌐 Go | 📅 2026-12-01
-* MCP Installer — <https://github.com/anaisbetts/mcp-installer> ⭐ 1,542 | 🐛 22 | 🌐 JavaScript | 📅 2024-11-26
+* ToolHive — Lightweight utility to simplify deployment & management — <https://github.com/StacklokLabs/toolhive> ⭐ 2,367 | 🐛 351 | 🌐 Go | 📅 2026-12-02
+* MCP Installer — <https://github.com/anaisbetts/mcp-installer> ⭐ 1,544 | 🐛 22 | 🌐 JavaScript | 📅 2024-11-26
 * mcp-get — CLI tool to install and manage MCP servers (Claude Desktop oriented) — <https://github.com/michaellatman/mcp-get> ⚠️ Archived
 * Remote MCP — Solution for remote MCP communication — <https://github.com/ssut/Remote-MCP> ⭐ 207 | 🐛 6 | 🌐 TypeScript | 📅 2025-03-27
 * mxcp — An open-source framework for building secure enterprise MCP tools — <http://github.com/raw-labs/mxcp> ⭐ 68 | 🐛 45 | 🌐 Python | 📅 2026-06-30
@@ -198,10 +198,10 @@ Other utilities:
 
 Provides access to local or remote file systems with configurable permissions.
 
-* FileSystem (modelcontextprotocol reference) — <https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30 (1)
-* FileStash — <https://github.com/mickael-kerjean/filestash/tree/master/server/plugin/plg_handler_mcp> ⭐ 14,942 | 🐛 135 | 🌐 Go | 📅 2026-11-27
+* FileSystem (modelcontextprotocol reference) — <https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30 (1)
+* FileStash — <https://github.com/mickael-kerjean/filestash/tree/master/server/plugin/plg_handler_mcp> ⭐ 14,949 | 🐛 135 | 🌐 Go | 📅 2026-11-27
 * FileSystem (mark3labs) — <https://github.com/mark3labs/mcp-filesystem-server> ⭐ 699 | 🐛 29 | 🌐 Go | 📅 2025-11-24 (2)
-* Everything Search — <https://github.com/mamertofabian/mcp-everything-search> ⭐ 371 | 🐛 8 | 🌐 Python | 📅 2026-10-17
+* Everything Search — <https://github.com/mamertofabian/mcp-everything-search> ⭐ 372 | 🐛 8 | 🌐 Python | 📅 2026-10-17
 * llm-context — <https://github.com/cyberchitta/llm-context.py> ⭐ 308 | 🐛 5 | 🌐 Python | 📅 2026-11-15
 * fast-filesystem-mcp — <https://github.com/efforthye/fast-filesystem-mcp> ⭐ 66 | 🐛 14 | 🌐 TypeScript | 📅 2026-05-23
 * Backup — <https://github.com/hexitex/MCP-Backup-Server> ⭐ 13 | 🐛 0 | 🌐 JavaScript | 📅 2025-08-08
@@ -212,7 +212,7 @@ Provides access to local or remote file systems with configurable permissions.
 
 Secure sandbox environments for code execution.
 
-* Microsandbox (⭐) — <https://github.com/microsandbox/microsandbox> ⭐ 9,281 | 🐛 205 | 🌐 Rust | 📅 2026-12-01
+* Microsandbox (⭐) — <https://github.com/microsandbox/microsandbox> ⭐ 9,291 | 🐛 191 | 🌐 Rust | 📅 2026-12-02
 * Docker (QuantGeekDev) — <https://github.com/QuantGeekDev/docker-mcp> ⭐ 506 | 🐛 16 | 🌐 Python | 📅 2024-12-14
 * E2B (⭐) — <https://github.com/e2b-dev/mcp-server> ⚠️ Archived
 
@@ -222,9 +222,9 @@ Secure sandbox environments for code execution.
 
 Git and version control related MCP servers.
 
-* GitLab — <https://github.com/modelcontextprotocol/servers/tree/main/src/gitlab> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
-* Git (direct) — <https://github.com/modelcontextprotocol/servers/tree/main/src/git> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
-* GitHub (1) — <https://github.com/github/github-mcp-server> ⭐ 34,886 | 🐛 501 | 🌐 Go | 📅 2026-12-01 (official)
+* GitLab — <https://github.com/modelcontextprotocol/servers/tree/main/src/gitlab> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
+* Git (direct) — <https://github.com/modelcontextprotocol/servers/tree/main/src/git> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
+* GitHub (1) — <https://github.com/github/github-mcp-server> ⭐ 34,918 | 🐛 503 | 🌐 Go | 📅 2026-12-02 (official)
 * Gitingest-MCP — <https://github.com/puravparab/Gitingest-MCP> ⭐ 139 | 🐛 5 | 🌐 Python | 📅 2025-03-21
 * GitHub Repos Manager — <https://github.com/kurdin/github-repos-manager-mcp> ⭐ 22 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-25
 * Phabricator — <https://github.com/baba786/phabricator-mcp-server>
@@ -235,8 +235,8 @@ Git and version control related MCP servers.
 
 Access to cloud storage platforms.
 
-* Google Drive — <https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
-* Microsoft 365 — <https://github.com/softeria/ms-365-mcp-server> ⭐ 1,182 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01
+* Google Drive — <https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
+* Microsoft 365 — <https://github.com/softeria/ms-365-mcp-server> ⭐ 1,185 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01
 * VideoDB (agent-toolkit) — <https://github.com/video-db/agent-toolkit/tree/main/modelcontextprotocol> ⭐ 50 | 🐛 8 | 🌐 Python | 📅 2026-11-18 (⭐)
 * Box (⭐) — <https://developer.box.com/guides/box-mcp/>
 
@@ -246,22 +246,22 @@ Access to cloud storage platforms.
 
 Database access with schema inspection and query capabilities.
 
-* PostgreSQL — <https://github.com/modelcontextprotocol/servers/tree/main/src/postgres> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
-* SQLite — <https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
-* Excel — <https://github.com/haris-musa/excel-mcp-server> ⭐ 4,392 | 🐛 0 | 🌐 Python | 📅 2026-12-01
-* Qdrant (⭐) — <https://github.com/qdrant/mcp-server-qdrant/> ⭐ 1,581 | 🐛 61 | 🌐 Python | 📅 2026-11-30
-* MySQL — <https://github.com/designcomputer/mysql_mcp_server> ⭐ 1,424 | 🐛 5 | 🌐 Python | 📅 2026-10-28
-* Neon (⭐) — <https://github.com/neondatabase/mcp-server-neon> ⭐ 667 | 🐛 61 | 🌐 TypeScript | 📅 2026-12-01
-* Redis (⭐) — <https://github.com/redis/mcp-redis> ⭐ 645 | 🐛 4 | 🌐 Python | 📅 2026-11-29
+* PostgreSQL — <https://github.com/modelcontextprotocol/servers/tree/main/src/postgres> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
+* SQLite — <https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
+* Excel — <https://github.com/haris-musa/excel-mcp-server> ⭐ 4,394 | 🐛 0 | 🌐 Python | 📅 2026-12-01
+* Qdrant (⭐) — <https://github.com/qdrant/mcp-server-qdrant/> ⭐ 1,582 | 🐛 61 | 🌐 Python | 📅 2026-11-30
+* MySQL — <https://github.com/designcomputer/mysql_mcp_server> ⭐ 1,423 | 🐛 5 | 🌐 Python | 📅 2026-10-28
+* Neon (⭐) — <https://github.com/neondatabase/mcp-server-neon> ⭐ 667 | 🐛 58 | 🌐 TypeScript | 📅 2026-12-02
+* Redis (⭐) — <https://github.com/redis/mcp-redis> ⭐ 647 | 🐛 6 | 🌐 Python | 📅 2026-11-29
 * Airtable — <https://github.com/domdomegg/airtable-mcp-server> ⭐ 455 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-13
-* MongoDB — <https://github.com/kiliczsh/mcp-mongo-server> ⭐ 283 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-11
+* MongoDB — <https://github.com/kiliczsh/mcp-mongo-server> ⭐ 282 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-11
 * MongoDB Lens — <https://github.com/furey/mongodb-lens> ⭐ 207 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-21
-* Snowflake — <https://github.com/isaacwasserman/mcp-snowflake-server> ⭐ 184 | 🐛 14 | 🌐 Python | 📅 2025-10-07
-* DuckDB — <https://github.com/ktanaka101/mcp-server-duckdb> ⭐ 179 | 🐛 7 | 🌐 Python | 📅 2025-05-05
+* Snowflake — <https://github.com/isaacwasserman/mcp-snowflake-server> ⭐ 185 | 🐛 14 | 🌐 Python | 📅 2025-10-07
+* DuckDB — <https://github.com/ktanaka101/mcp-server-duckdb> ⭐ 178 | 🐛 7 | 🌐 Python | 📅 2025-05-05
 * BigQuery — <https://github.com/LucasHild/mcp-server-bigquery> ⭐ 129 | 🐛 0 | 🌐 Python | 📅 2026-11-06 (1) & <https://github.com/ergut/mcp-bigquery-server> ⭐ 148 | 🐛 1 | 🌐 TypeScript | 📅 2026-05-22 (2)
 * DBUtils — <https://github.com/donghao1393/mcp-dbutils> ⭐ 89 | 🐛 14 | 🌐 Python | 📅 2026-11-14
 * NocoDB — <https://github.com/edwinbernadus/nocodb-mcp-server> ⭐ 76 | 🐛 1 | 🌐 JavaScript | 📅 2026-03-30
-* Couchbase (⭐) — <https://github.com/Couchbase-Ecosystem/mcp-server-couchbase> ⭐ 34 | 🐛 13 | 🌐 Python | 📅 2026-12-01
+* Couchbase (⭐) — <https://github.com/Couchbase-Ecosystem/mcp-server-couchbase> ⭐ 34 | 🐛 14 | 🌐 Python | 📅 2026-12-02
 * TiDB — <https://github.com/c4pt0r/mcp-server-tidb> ⭐ 24 | 🐛 6 | 🌐 Python | 📅 2025-04-15
 * Many other DB-specific servers are listed in Community Servers.
 
@@ -271,9 +271,9 @@ Database access with schema inspection and query capabilities.
 
 Integration with chat and messaging platforms.
 
-* Atlassian — <https://github.com/sooperset/mcp-atlassian> ⭐ 6,176 | 🐛 283 | 🌐 Python | 📅 2026-11-23
-* Slack — <https://github.com/korotovsky/slack-mcp-server> ⭐ 1,907 | 🐛 95 | 🌐 Go | 📅 2026-07-16
-* LINE Official Account (⭐) — <https://github.com/line/line-bot-mcp-server> ⭐ 809 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-29
+* Atlassian — <https://github.com/sooperset/mcp-atlassian> ⭐ 6,182 | 🐛 284 | 🌐 Python | 📅 2026-11-23
+* Slack — <https://github.com/korotovsky/slack-mcp-server> ⭐ 1,910 | 🐛 96 | 🌐 Go | 📅 2026-07-16
+* LINE Official Account (⭐) — <https://github.com/line/line-bot-mcp-server> ⭐ 809 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-29
 * Linear — <https://github.com/jerhadf/linear-mcp-server> ⭐ 348 | 🐛 22 | 🌐 JavaScript | 📅 2025-05-01
 * ntfy — <https://github.com/gitmotion/ntfy-me-mcp> ⭐ 77 | 🐛 11 | 🌐 TypeScript | 📅 2026-10-08
 * Carbon Voice (⭐) — <https://github.com/PhononX/cv-mcp-server> ⭐ 10 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27
@@ -284,8 +284,8 @@ Integration with chat and messaging platforms.
 
 Access observability and monitoring systems.
 
-* Sentry — <https://github.com/modelcontextprotocol/servers/tree/main/src/sentry> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
-* VictoriaMetrics — <https://github.com/VictoriaMetrics-Community/mcp-victoriametrics> ⭐ 248 | 🐛 11 | 🌐 Go | 📅 2026-11-30
+* Sentry — <https://github.com/modelcontextprotocol/servers/tree/main/src/sentry> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
+* VictoriaMetrics — <https://github.com/VictoriaMetrics-Community/mcp-victoriametrics> ⭐ 248 | 🐛 9 | 🌐 Go | 📅 2026-12-02
 * Metoro — <https://github.com/metoro-io/metoro-mcp-server> ⭐ 51 | 🐛 2 | 🌐 Go | 📅 2026-06-02
 * Raygun — <https://github.com/MindscapeHQ/mcp-server-raygun> ⭐ 31 | 🐛 3 | 📅 2026-09-02
 * Signoz — <https://github.com/DrDroidLab/signoz-mcp-server> ⭐ 14 | 🐛 0 | 🌐 Python | 📅 2026-03-04
@@ -297,21 +297,21 @@ Access observability and monitoring systems.
 
 Web fetching, scraping, and search.
 
-* Puppeteer — <https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
-* Brave Search — <https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
-* Fetch — <https://github.com/modelcontextprotocol/servers/tree/main/src/fetch> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
-* Apify Actors & RAG Web Browser — <https://github.com/apify/actors-mcp-server> ⭐ 18,672 | 🐛 285 | 🌐 TypeScript | 📅 2026-12-01 and <https://github.com/apify/mcp-server-rag-web-browser> ⚠️ Archived
-* Playwright — <https://github.com/executeautomation/mcp-playwright> ⭐ 5,681 | 🐛 50 | 🌐 TypeScript | 📅 2025-12-13
-* Exa Search (⭐) — <https://github.com/exa-labs/exa-mcp-server> ⭐ 5,286 | 🐛 9 | 🌐 TypeScript | 📅 2026-12-01
-* ArXiv — <https://github.com/blazickjp/arxiv-mcp-server> ⭐ 3,315 | 🐛 9 | 🌐 Python | 📅 2026-11-14
-* Bright Data — <https://github.com/luminati-io/brightdata-mcp> ⭐ 2,741 | 🐛 25 | 🌐 JavaScript | 📅 2026-11-30
-* Search1API — <https://github.com/fatwang2/search1api-mcp> ⭐ 177 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30
+* Puppeteer — <https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
+* Brave Search — <https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
+* Fetch — <https://github.com/modelcontextprotocol/servers/tree/main/src/fetch> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
+* Apify Actors & RAG Web Browser — <https://github.com/apify/actors-mcp-server> ⭐ 18,920 | 🐛 274 | 🌐 TypeScript | 📅 2026-12-02 and <https://github.com/apify/mcp-server-rag-web-browser> ⚠️ Archived
+* Playwright — <https://github.com/executeautomation/mcp-playwright> ⭐ 5,683 | 🐛 50 | 🌐 TypeScript | 📅 2025-12-13
+* Exa Search (⭐) — <https://github.com/exa-labs/exa-mcp-server> ⭐ 5,291 | 🐛 9 | 🌐 TypeScript | 📅 2026-12-02
+* ArXiv — <https://github.com/blazickjp/arxiv-mcp-server> ⭐ 3,318 | 🐛 9 | 🌐 Python | 📅 2026-11-14
+* Bright Data — <https://github.com/luminati-io/brightdata-mcp> ⭐ 2,776 | 🐛 12 | 🌐 JavaScript | 📅 2026-12-02
+* Search1API — <https://github.com/fatwang2/search1api-mcp> ⭐ 177 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02
 * Scrapeless — <https://github.com/scrapeless-ai/scrapeless-mcp-server> ⭐ 170 | 🐛 2 | 🌐 TypeScript | 📅 2026-09-08
 * RivalSearchMCP — <https://github.com/damionrashford/RivalSearchMCP> ⭐ 142 | 🐛 7 | 🌐 Python | 📅 2026-11-12
 * Google News — <https://github.com/ChanMeng666/server-google-news> ⭐ 133 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-06
 * Tavily — <https://github.com/Tomatio13/mcp-server-tavily> ⭐ 50 | 🐛 1 | 🌐 Python | 📅 2025-08-19
 * Kagi Search — <https://github.com/ac3xx/mcp-servers-kagi> ⭐ 44 | 🐛 5 | 🌐 TypeScript | 📅 2024-12-13
-* Websearch (SearXNG) — <https://github.com/mnhlt/WebSearch-MCP> ⭐ 42 | 🐛 1 | 🌐 JavaScript | 📅 2025-04-30 and <https://github.com/ihor-sokoliuk/mcp-searxng> ⭐ 1,396 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-30
+* Websearch (SearXNG) — <https://github.com/mnhlt/WebSearch-MCP> ⭐ 43 | 🐛 1 | 🌐 JavaScript | 📅 2025-04-30 and <https://github.com/ihor-sokoliuk/mcp-searxng> ⭐ 1,400 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-30
 * Dumpling AI — <https://github.com/Dumpling-AI/mcp-server-dumplingai> ⭐ 30 | 🐛 8 | 🌐 JavaScript | 📅 2025-07-10
 * PapersWithCode — <https://github.com/hbg/mcp-paperswithcode> ⭐ 26 | 🐛 4 | 🌐 Python | 📅 2025-06-07
 * NYTimes — <https://github.com/angheljf/nyt> ⭐ 18 | 🐛 2 | 🌐 JavaScript | 📅 2026-07-23
@@ -325,10 +325,10 @@ Web fetching, scraping, and search.
 
 Mapping and geolocation.
 
-* Google Maps — <https://github.com/modelcontextprotocol/servers/tree/main/src/google-maps> ⭐ 92,410 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
-* QGIS — <https://github.com/jjsantos01/qgis_mcp> ⭐ 1,167 | 🐛 20 | 🌐 Python | 📅 2025-10-01
+* Google Maps — <https://github.com/modelcontextprotocol/servers/tree/main/src/google-maps> ⭐ 92,441 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
+* QGIS — <https://github.com/jjsantos01/qgis_mcp> ⭐ 1,168 | 🐛 20 | 🌐 Python | 📅 2025-10-01
 * IPLocate — <https://github.com/iplocate/mcp-server-iplocate> ⭐ 20 | 🐛 1 | 🌐 JavaScript | 📅 2025-06-29
-* IP2Location.io — <https://github.com/ip2location/mcp-ip2location-io> ⭐ 18 | 🐛 0 | 🌐 Python | 📅 2026-11-17
+* IP2Location.io — <https://github.com/ip2location/mcp-ip2location-io> ⭐ 18 | 🐛 0 | 🌐 Python | 📅 2026-12-02
 * Campertunity — <https://github.com/campertunity/mcp-server> ⭐ 17 | 🐛 1 | 🌐 TypeScript | 📅 2026-04-15
 
 ***
@@ -349,11 +349,11 @@ Marketing and analytics tools.
 
 Personal knowledge and notes integrations.
 
-* Obsidian (1/2) — <https://github.com/MarkusPfundstein/mcp-obsidian> ⭐ 4,558 | 🐛 101 | 🌐 Python | 📅 2026-08-31 and <https://github.com/calclavia/mcp-obsidian>
+* Obsidian (1/2) — <https://github.com/MarkusPfundstein/mcp-obsidian> ⭐ 4,559 | 🐛 101 | 🌐 Python | 📅 2026-08-31 and <https://github.com/calclavia/mcp-obsidian>
 * eBook-mcp — <https://github.com/onebirdrocks/ebook-mcp> ⭐ 398 | 🐛 5 | 🌐 Python | 📅 2026-01-10
 * Todoist — <https://github.com/abhiz123/todoist-mcp-server> ⭐ 392 | 🐛 17 | 🌐 JavaScript | 📅 2025-04-20
 * OMEGA — <https://github.com/omega-memory/core> ⭐ 227 | 🐛 2 | 🌐 Python | 📅 2026-10-09 (Persistent memory for AI coding agents. #1 on LongMemEval benchmark (95.4%). 12 MCP tools with semantic search, auto-capture, and intelligent forgetting. Local-first, zero cloud dependency.)
-* Notion (1/2) — <https://github.com/danhilse/notion_mcp> ⭐ 210 | 🐛 5 | 🌐 Python | 📅 2024-12-18 and <https://github.com/suekou/mcp-notion-server> ⭐ 926 | 🐛 9 | 🌐 TypeScript | 📅 2026-07-31
+* Notion (1/2) — <https://github.com/danhilse/notion_mcp> ⭐ 210 | 🐛 5 | 🌐 Python | 📅 2024-12-18 and <https://github.com/suekou/mcp-notion-server> ⭐ 925 | 🐛 9 | 🌐 TypeScript | 📅 2026-07-31
 * Apple Notes — <https://github.com/sirmews/apple-notes-mcp> ⚠️ Archived (macOS)
 * Google Keep — <https://github.com/feuerdev/keep-mcp> ⭐ 118 | 🐛 0 | 🌐 Python | 📅 2026-11-16
 * Slite — <https://github.com/fajarmf/slite-mcp> ⭐ 2 | 🐛 2 | 🌐 TypeScript | 📅 2026-03-12
@@ -364,9 +364,9 @@ Personal knowledge and notes integrations.
 
 Cloud vendors and orchestration.
 
-* Cloudflare (⭐) — <https://github.com/cloudflare/mcp-server-cloudflare> ⭐ 4,505 | 🐛 64 | 🌐 TypeScript | 📅 2026-10-22
-* Google Cloud Run — <https://github.com/GoogleCloudPlatform/cloud-run-mcp> ⭐ 641 | 🐛 24 | 🌐 JavaScript | 📅 2026-12-01
-* Kubernetes (multiple implementations) — <https://github.com/strowk/mcp-k8s-go> ⭐ 382 | 🐛 9 | 🌐 Go | 📅 2026-11-18 (1), <https://github.com/weibaohui/k8m> ⭐ 898 | 🐛 32 | 🌐 Go | 📅 2026-11-07 (2), <https://github.com/StacklokLabs/mkp> ⭐ 59 | 🐛 13 | 🌐 Go | 📅 2026-11-30 (3)
+* Cloudflare (⭐) — <https://github.com/cloudflare/mcp-server-cloudflare> ⭐ 4,508 | 🐛 64 | 🌐 TypeScript | 📅 2026-10-22
+* Google Cloud Run — <https://github.com/GoogleCloudPlatform/cloud-run-mcp> ⭐ 642 | 🐛 23 | 🌐 JavaScript | 📅 2026-12-02
+* Kubernetes (multiple implementations) — <https://github.com/strowk/mcp-k8s-go> ⭐ 383 | 🐛 9 | 🌐 Go | 📅 2026-11-18 (1), <https://github.com/weibaohui/k8m> ⭐ 898 | 🐛 32 | 🌐 Go | 📅 2026-11-07 (2), <https://github.com/StacklokLabs/mkp> ⭐ 59 | 🐛 13 | 🌐 Go | 📅 2026-11-30 (3)
 * Tinybird (⭐) — <https://github.com/tinybirdco/mcp-tinybird> ⚠️ Archived
 * Render — <https://render.com/docs/mcp-server>
 
@@ -376,7 +376,7 @@ Cloud vendors and orchestration.
 
 Automation platforms and workflow tools.
 
-* Pipedream — <https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol> ⭐ 11,803 | 🐛 4,836 | 🌐 JavaScript | 📅 2026-12-01
+* Pipedream — <https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol> ⭐ 11,807 | 🐛 4,842 | 🌐 JavaScript | 📅 2026-12-02
 * Taskade (⭐) — <https://github.com/taskade/mcp> ⭐ 170 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-26
 * Make (2) — <https://github.com/danishashko/make-mcp> ⭐ 11 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-14 — Unofficial community fork with 200+ modules, auto-healing, and router support
 * Make (⭐) — <https://github.com/integromat/make-mcp-server>
@@ -402,12 +402,12 @@ Shell, OS, and task automation.
 Social platforms integration.
 
 * Spotify — <https://github.com/varunneal/spotify-mcp> ⭐ 615 | 🐛 27 | 🌐 Python | 📅 2026-03-11
-* YouTube — <https://github.com/anaisbetts/mcp-youtube> ⭐ 555 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-16 and <https://github.com/kimtaeyoon83/mcp-server-youtube-transcript> ⭐ 608 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-21
+* YouTube — <https://github.com/anaisbetts/mcp-youtube> ⭐ 555 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-16 and <https://github.com/kimtaeyoon83/mcp-server-youtube-transcript> ⭐ 610 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-21
 * TikTok — <https://github.com/Seym0n/tiktok-mcp> ⭐ 210 | 🐛 0 | 🌐 JavaScript | 📅 2026-08-19
 * Instagram DMs — <https://github.com/trypeggy/instagram_dm_mcp> ⭐ 191 | 🐛 7 | 🌐 Python | 📅 2025-08-13
 * BlueSky — <https://github.com/keturiosakys/bluesky-context-server> ⭐ 35 | 🐛 1 | 🌐 TypeScript | 📅 2025-08-10
 * X/Twitter — <https://github.com/mbelinky/x-mcp-server> ⭐ 24 | 🐛 3 | 🌐 TypeScript | 📅 2025-06-27
-* Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — <https://github.com/socialneuron/mcp-server> ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 \[npm: @socialneuron/mcp-server]
+* Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — <https://github.com/socialneuron/mcp-server> ⭐ 5 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-02 \[npm: @socialneuron/mcp-server]
 
 ***
 
@@ -415,7 +415,7 @@ Social platforms integration.
 
 Game engines and tooling.
 
-* Unity Engine (various) — <https://github.com/IvanMurzak/Unity-MCP> ⭐ 4,748 | 🐛 63 | 🌐 C# | 📅 2026-12-01, <https://github.com/CoderGamester/mcp-unity> ⭐ 2,021 | 🐛 7 | 🌐 C# | 📅 2026-10-11, <https://github.com/codemaestroai/advanced-unity-mcp> ⭐ 95 | 🐛 2 | 📅 2026-03-30
+* Unity Engine (various) — <https://github.com/IvanMurzak/Unity-MCP> ⭐ 4,762 | 🐛 63 | 🌐 C# | 📅 2026-12-02, <https://github.com/CoderGamester/mcp-unity> ⭐ 2,022 | 🐛 7 | 🌐 C# | 📅 2026-10-11, <https://github.com/codemaestroai/advanced-unity-mcp> ⭐ 95 | 🐛 2 | 📅 2026-03-30
 
 ***
 
@@ -423,10 +423,10 @@ Game engines and tooling.
 
 Payments, market data, and finance tools.
 
-* Stripe (⭐) — <https://github.com/stripe/agent-toolkit> ⭐ 2,103 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-25
-* awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — <https://github.com/xpaysh/awesome-x402> ⭐ 309 | 🐛 1,278 | 📅 2026-07-28
+* Stripe (⭐) — <https://github.com/stripe/agent-toolkit> ⭐ 2,108 | 🐛 37 | 🌐 JavaScript | 📅 2026-12-01
+* awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — <https://github.com/xpaysh/awesome-x402> ⭐ 310 | 🐛 1,291 | 📅 2026-07-28
 * PayPal (⭐) — <https://github.com/paypal/agent-toolkit> ⭐ 201 | 🐛 53 | 🌐 TypeScript | 📅 2026-09-01
-* Octagon (⭐) — <https://github.com/OctagonAI/octagon-mcp-server> ⭐ 149 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-15
+* Octagon (⭐) — <https://github.com/OctagonAI/octagon-mcp-server> ⭐ 149 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-15
 * CoinMarket — <https://github.com/anjor/coinmarket-mcp-server> ⭐ 49 | 🐛 1 | 🌐 Python | 📅 2025-06-24
 * Chargebee (⭐) — <https://github.com/chargebee/agentkit/tree/main/modelcontextprotocol> ⚠️ Archived
 * LongPort OpenAPI (⭐) — <https://github.com/longportapp/openapi/tree/main/mcp> ⭐ 11 | 🐛 8 | 🌐 Rust | 📅 2026-11-26
@@ -442,8 +442,8 @@ Payments, market data, and finance tools.
 
 Papers, datasets, and domain data.
 
-* ArXiv — <https://github.com/blazickjp/arxiv-mcp-server> ⭐ 3,315 | 🐛 9 | 🌐 Python | 📅 2026-11-14
-* OpenNutrition — <https://github.com/deadletterq/mcp-opennutrition> ⭐ 216 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-02
+* ArXiv — <https://github.com/blazickjp/arxiv-mcp-server> ⭐ 3,318 | 🐛 9 | 🌐 Python | 📅 2026-11-14
+* OpenNutrition — <https://github.com/deadletterq/mcp-opennutrition> ⭐ 217 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-02
 * Ancestry — <https://github.com/reeeeemo/ancestry-mcp> ⚠️ Archived
 * Congress (legislative data) — <https://github.com/amurshak/congressMCP> ⭐ 36 | 🐛 7 | 🌐 Python | 📅 2026-08-27
 * Probe.dev — <https://mcp.probe.dev>
@@ -455,14 +455,14 @@ Papers, datasets, and domain data.
 AI model & ML service integrations.
 
 * HuggingFace Spaces — <https://github.com/evalstate/mcp-hfspace> ⭐ 387 | 🐛 11 | 🌐 TypeScript | 📅 2025-06-13
-* NeuroLink — <https://github.com/juspay/neurolink> ⭐ 169 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-01
+* NeuroLink — <https://github.com/juspay/neurolink> ⭐ 170 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02
 * OpenAI Compatible Chat — <https://github.com/pyroprompts/any-chat-completions-mcp> ⭐ 166 | 🐛 9 | 🌐 JavaScript | 📅 2025-05-01
 * Chronulus AI — <https://github.com/ChronulusAI/chronulus-mcp> ⭐ 112 | 🐛 3 | 🌐 Python | 📅 2025-07-19
 * Perplexity — <https://github.com/tanigami/mcp-server-perplexity> ⭐ 95 | 🐛 3 | 🌐 Python | 📅 2024-12-25
 * LlamaCloud — <https://github.com/run-llama/mcp-server-llamacloud> ⚠️ Archived
 * OpenAI — <https://github.com/pierrebrunelle/mcp-server-openai> ⭐ 84 | 🐛 6 | 🌐 Python | 📅 2024-11-28
 * PiAPI — <https://github.com/apinetwork/piapi-mcp-server> ⭐ 76 | 🐛 7 | 🌐 TypeScript | 📅 2026-09-17
-* ZenML (⭐) — <https://github.com/zenml-io/mcp-zenml> ⭐ 49 | 🐛 0 | 🌐 Python | 📅 2026-11-24
+* ZenML (⭐) — <https://github.com/zenml-io/mcp-zenml> ⭐ 49 | 🐛 3 | 🌐 Python | 📅 2026-12-01
 * Agentset AI — <https://github.com/agentset-ai/mcp-server> ⭐ 30 | 🐛 0 | 🌐 JavaScript | 📅 2025-06-16
 * Creatify — <https://github.com/TSavo/creatify-mcp> ⭐ 23 | 🐛 3 | 🌐 TypeScript | 📅 2025-05-26
 
@@ -472,18 +472,18 @@ AI model & ML service integrations.
 
 Developer-focused MCP servers and tools.
 
-* Mastra/mcp (⭐) — <https://github.com/mastra-ai/mastra/tree/main/packages/mcp> ⭐ 29,930 | 🐛 883 | 🌐 TypeScript | 📅 2026-12-01
-* Figma — <https://github.com/GLips/Figma-Context-MCP> ⭐ 16,350 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-15
-* Octocode — <https://github.com/bgauryy/octocode-mcp> ⭐ 971 | 🐛 13 | 🌐 Rust | 📅 2026-12-01
-* CentralMind/Gateway — <https://github.com/centralmind/gateway> ⭐ 549 | 🐛 17 | 🌐 Go | 📅 2025-07-18
-* flutter-skill — <https://github.com/ai-dashboad/flutter-skill> ⭐ 415 | 🐛 12 | 🌐 Dart | 📅 2026-09-01 — AI-powered E2E testing bridge for any app. Supports Flutter, iOS, Android, Web, Electron, Tauri, KMP, React Native, .NET MAUI.
-* Comet Opik (⭐) — <https://github.com/comet-ml/opik-mcp> ⭐ 227 | 🐛 5 | 🌐 Python | 📅 2026-11-26
+* Mastra/mcp (⭐) — <https://github.com/mastra-ai/mastra/tree/main/packages/mcp> ⭐ 29,969 | 🐛 817 | 🌐 TypeScript | 📅 2026-12-02
+* Figma — <https://github.com/GLips/Figma-Context-MCP> ⭐ 16,362 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-15
+* Octocode — <https://github.com/bgauryy/octocode-mcp> ⭐ 972 | 🐛 14 | 🌐 Rust | 📅 2026-12-02
+* CentralMind/Gateway — <https://github.com/centralmind/gateway> ⭐ 550 | 🐛 17 | 🌐 Go | 📅 2025-07-18
+* flutter-skill — <https://github.com/ai-dashboad/flutter-skill> ⭐ 417 | 🐛 12 | 🌐 Dart | 📅 2026-09-01 — AI-powered E2E testing bridge for any app. Supports Flutter, iOS, Android, Web, Electron, Tauri, KMP, React Native, .NET MAUI.
+* Comet Opik (⭐) — <https://github.com/comet-ml/opik-mcp> ⭐ 227 | 🐛 9 | 🌐 Python | 📅 2026-12-02
 * VSCode Devtools — <https://github.com/biegehydra/BifrostMCP> ⭐ 225 | 🐛 8 | 🌐 TypeScript | 📅 2026-03-27
-* DefangLabs/defang — <https://github.com/DefangLabs/defang> ⭐ 169 | 🐛 220 | 🌐 Go | 📅 2026-11-26
-* Postman — <https://github.com/delano/postman-mcp-server> ⭐ 157 | 🐛 10 | 🌐 TypeScript | 📅 2026-02-11
+* DefangLabs/defang — <https://github.com/DefangLabs/defang> ⭐ 169 | 🐛 224 | 🌐 Go | 📅 2026-12-02
+* Postman — <https://github.com/delano/postman-mcp-server> ⭐ 158 | 🐛 10 | 🌐 TypeScript | 📅 2026-02-11
 * marimo (⭐) — <https://github.com/marimo-team/codemirror-mcp> ⭐ 79 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-25
 * OpenAPI Schema Explorer — <https://github.com/kadykov/mcp-openapi-schema-explorer> ⭐ 76 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-21
-* Bucket — <https://github.com/bucketco/bucket-javascript-sdk/tree/main/packages/cli#model-context-protocol> ⭐ 26 | 🐛 19 | 🌐 TypeScript | 📅 2026-12-01
+* Bucket — <https://github.com/bucketco/bucket-javascript-sdk/tree/main/packages/cli#model-context-protocol> ⭐ 26 | 🐛 22 | 🌐 TypeScript | 📅 2026-12-02
 * QA Sphere (⭐) — <https://github.com/Hypersequent/qasphere-mcp> ⚠️ Archived
 * Currents (⭐) — <https://github.com/currents-dev/currents-mcp> ⭐ 22 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-20
 * HendryAvila/Hoofy — <https://github.com/HendryAvila/Hoofy> ⭐ 16 | 🐛 0 | 🌐 Go | 📅 2026-03-12 — Spec-driven development companion with persistent memory (SQLite + FTS5 + knowledge graph), adaptive change pipeline (12 flow variants), greenfield project pipeline with Clarity Gate, and business rules extraction. 32 MCP tools. Single Go binary.
@@ -497,8 +497,8 @@ Developer-focused MCP servers and tools.
 
 Charting and diagram tools.
 
-* Chart (AntV) — <https://github.com/antvis/mcp-server-chart> ⭐ 4,424 | 🐛 9 | 🌐 TypeScript | 📅 2026-08-27
-* Mermaid — <https://github.com/hustcc/mcp-mermaid> ⭐ 651 | 🐛 11 | 🌐 TypeScript | 📅 2026-05-15
+* Chart (AntV) — <https://github.com/antvis/mcp-server-chart> ⭐ 4,423 | 🐛 9 | 🌐 TypeScript | 📅 2026-08-27
+* Mermaid — <https://github.com/hustcc/mcp-mermaid> ⭐ 652 | 🐛 11 | 🌐 TypeScript | 📅 2026-05-15
 * ECharts — <https://github.com/hustcc/mcp-echarts> ⭐ 270 | 🐛 4 | 🌐 TypeScript | 📅 2026-08-27
 * VegaLite — <https://github.com/isaacwasserman/mcp-vegalite-server> ⭐ 100 | 🐛 7 | 🌐 Python | 📅 2025-05-16
 * unified-diff-mcp — <https://github.com/gorosun/unified-diff-mcp> ⭐ 12 | 🐛 3 | 🌐 TypeScript | 📅 2025-06-02
@@ -517,8 +517,8 @@ Identity and access management.
 
 Single MCP endpoints that expose many integrations.
 
-* Pipedream — <https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol> ⭐ 11,803 | 🐛 4,836 | 🌐 JavaScript | 📅 2026-12-01
-* MCPJungle — <https://github.com/mcpjungle/MCPJungle> ⭐ 1,643 | 🐛 127 | 🌐 Go | 📅 2026-11-29
+* Pipedream — <https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol> ⭐ 11,807 | 🐛 4,842 | 🌐 JavaScript | 📅 2026-12-02
+* MCPJungle — <https://github.com/mcpjungle/MCPJungle> ⭐ 1,646 | 🐛 131 | 🌐 Go | 📅 2026-11-29
 * Magg — <https://github.com/sitbon/magg> ⭐ 143 | 🐛 8 | 🌐 Python | 📅 2026-09-27
 * Plugged.in — <https://github.com/VeriTeknik/pluggedin-mcp-proxy> ⭐ 138 | 🐛 1 | 🌐 TypeScript | 📅 2026-05-10
 * MCP Aggregator / Combine — <https://github.com/nazar256/combine-mcp> ⭐ 35 | 🐛 2 | 🌐 Go | 📅 2025-11-24
@@ -581,7 +581,7 @@ Commerce and marketplace integrations.
 
 Orchestration and data pipeline platforms.
 
-* Keboola (⭐) — <https://github.com/keboola/keboola-mcp-server> ⭐ 84 | 🐛 46 | 🌐 Python | 📅 2026-11-30
+* Keboola (⭐) — <https://github.com/keboola/keboola-mcp-server> ⭐ 84 | 🐛 45 | 🌐 Python | 📅 2026-12-02
 
 ***
 
@@ -589,7 +589,7 @@ Orchestration and data pipeline platforms.
 
 Robotics and device control.
 
-* Bagel — <https://github.com/Extelligence-ai/bagel> ⭐ 407 | 🐛 30 | 🌐 Python | 📅 2026-11-17
+* Bagel — <https://github.com/Extelligence-ai/bagel> ⭐ 408 | 🐛 30 | 🌐 Python | 📅 2026-11-17
 
 ***
 
@@ -597,16 +597,16 @@ Robotics and device control.
 
 A broad collection of community-maintained MCP servers (selected highlights — many more are available in the ecosystem):
 
-* bytebase/dbhub — <https://github.com/bytebase/dbhub> ⭐ 4,029 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-25
-* Android MCP — <https://github.com/minhalvp/android-mcp-server> ⭐ 815 | 🐛 9 | 🌐 Python | 📅 2026-11-28
-* Binary Ninja integration — <https://github.com/fosdickio/binary_ninja_mcp> ⭐ 472 | 🐛 48 | 🌐 Python | 📅 2026-11-13
+* bytebase/dbhub — <https://github.com/bytebase/dbhub> ⭐ 4,041 | 🐛 15 | 🌐 TypeScript | 📅 2026-12-02
+* Android MCP — <https://github.com/minhalvp/android-mcp-server> ⭐ 817 | 🐛 9 | 🌐 Python | 📅 2026-11-28
+* Binary Ninja integration — <https://github.com/fosdickio/binary_ninja_mcp> ⭐ 482 | 🐛 48 | 🌐 Python | 📅 2026-11-13
 * Airtable — <https://github.com/domdomegg/airtable-mcp-server> ⭐ 455 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-13
 * Apple Notes — <https://github.com/RafalWilinski/mcp-apple-notes> ⭐ 418 | 🐛 21 | 🌐 TypeScript | 📅 2024-12-17
 * BloodHound-MCP — <https://github.com/MorDavid/BloodHound-MCP-AI> ⭐ 385 | 🐛 0 | 🌐 Python | 📅 2025-06-02
 * Apple Shortcuts — <https://github.com/recursechat/mcp-server-apple-shortcuts> ⭐ 358 | 🐛 6 | 🌐 JavaScript | 📅 2024-12-22
 * Calculator — <https://github.com/githejie/mcp-server-calculator> ⭐ 160 | 🐛 8 | 🌐 Python | 📅 2026-08-08
 * BigQuery servers — <https://github.com/LucasHild/mcp-server-bigquery> ⭐ 129 | 🐛 0 | 🌐 Python | 📅 2026-11-06 and <https://github.com/ergut/mcp-bigquery-server> ⭐ 148 | 🐛 1 | 🌐 TypeScript | 📅 2026-05-22
-* CalDAV MCP — <https://github.com/dominik1001/caldav-mcp> ⭐ 116 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-01
+* CalDAV MCP — <https://github.com/dominik1001/caldav-mcp> ⭐ 117 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-02
 * Basecamp — <https://github.com/georgeantonopoulos/Basecamp-MCP-Server> ⭐ 101 | 🐛 2 | 🌐 Python | 📅 2026-11-25
 * AniList — <https://github.com/yuna0x0/anilist-mcp> ⭐ 90 | 🐛 4 | 🌐 TypeScript | 📅 2026-07-13
 * Algorand — <https://github.com/GoPlausible/algorand-mcp> ⭐ 44 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-09
@@ -615,7 +615,7 @@ A broad collection of community-maintained MCP servers (selected highlights — 
 * Bing Webmaster Tools — <https://github.com/isiahw1/mcp-server-bing-webmaster> ⭐ 32 | 🐛 3 | 🌐 Python | 📅 2026-02-10
 * Agentset — <https://github.com/agentset-ai/mcp-server> ⭐ 30 | 🐛 0 | 🌐 JavaScript | 📅 2025-06-16
 * AnkiConnect — <https://github.com/spacholski1225/anki-connect-mcp> ⭐ 27 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-02
-* Alertmanager — <https://github.com/ntk148v/alertmanager-mcp-server> ⭐ 26 | 🐛 1 | 🌐 Python | 📅 2026-10-26
+* Alertmanager — <https://github.com/ntk148v/alertmanager-mcp-server> ⭐ 26 | 🐛 1 | 🌐 Python | 📅 2026-12-02
 * Currents — <https://github.com/currents-dev/currents-mcp> ⭐ 22 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-20
 * Backup — <https://github.com/hexitex/MCP-Backup-Server> ⭐ 13 | 🐛 0 | 🌐 JavaScript | 📅 2025-08-08
 * Box community server — <https://github.com/hmk/box-mcp-server> ⭐ 11 | 🐛 2 | 🌐 JavaScript | 📅 2025-08-22
@@ -633,13 +633,13 @@ A broad collection of community-maintained MCP servers (selected highlights — 
 
 Clients and UI tools that consume MCP servers:
 
-* Zed — <https://github.com/zed-industries/zed> ⭐ 96,095 | 🐛 3,051 | 🌐 Rust | 📅 2026-12-01
-* Continue — <https://github.com/continuedev/continue> ⭐ 36,595 | 🐛 860 | 🌐 TypeScript | 📅 2026-11-29
+* Zed — <https://github.com/zed-industries/zed> ⭐ 96,212 | 🐛 3,032 | 🌐 Rust | 📅 2026-12-02
+* Continue — <https://github.com/continuedev/continue> ⭐ 36,604 | 🐛 861 | 🌐 TypeScript | 📅 2026-11-29
 * gpt-computer-assistant — <https://github.com/Upsonic/gpt-computer-assistant> ⭐ 7,970 | 🐛 38 | 🌐 Python | 📅 2026-06-18
-* genkit — <https://github.com/firebase/genkit> ⭐ 6,655 | 🐛 640 | 🌐 TypeScript | 📅 2026-12-01
-* mcphub.nvim — <https://github.com/ravitemer/mcphub.nvim> ⭐ 1,794 | 🐛 26 | 🌐 Lua | 📅 2026-01-18
+* genkit — <https://github.com/firebase/genkit> ⭐ 6,666 | 🐛 605 | 🌐 TypeScript | 📅 2026-12-02
+* mcphub.nvim — <https://github.com/ravitemer/mcphub.nvim> ⭐ 1,795 | 🐛 26 | 🌐 Lua | 📅 2026-01-18
 * Nerve — <https://github.com/evilsocket/nerve> ⚠️ Archived
-* MCP-Bridge — <https://github.com/SecretiveShell/MCP-Bridge> ⭐ 921 | 🐛 37 | 🌐 Python | 📅 2025-12-08
+* MCP-Bridge — <https://github.com/SecretiveShell/MCP-Bridge> ⭐ 922 | 🐛 37 | 🌐 Python | 📅 2025-12-08
 * mcp-cli — <https://github.com/wong2/mcp-cli> ⭐ 446 | 🐛 10 | 🌐 JavaScript | 📅 2026-06-08
 * Shinkai — <http://github.com/dcSpark/shinkai-apps/> ⭐ 438 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-18
 * MCP-Chatbot (⭐ CLI) — <https://github.com/3choff/mcp-chatbot> ⭐ 251 | 🐛 2 | 🌐 Python | 📅 2024-12-05
@@ -660,9 +660,9 @@ Frameworks and scaffolding for building MCP servers:
 
 Frameworks and scaffolding for building MCP servers:
 
-* ToolHive — <https://github.com/Stacklok/toolhive> ⭐ 2,364 | 🐛 343 | 🌐 Go | 📅 2026-12-01
+* ToolHive — <https://github.com/Stacklok/toolhive> ⭐ 2,367 | 🐛 351 | 🌐 Go | 📅 2026-12-02
 * mcp-framework — <https://github.com/QuantGeekDev/mcp-framework> ⭐ 1,011 | 🐛 32 | 🌐 TypeScript | 📅 2026-04-16
-* centralmind/gateway — <https://github.com/centralmind/gateway> ⭐ 549 | 🐛 17 | 🌐 Go | 📅 2025-07-18
+* centralmind/gateway — <https://github.com/centralmind/gateway> ⭐ 550 | 🐛 17 | 🌐 Go | 📅 2025-07-18
 * LiteMCP — <https://github.com/wong2/litemcp> ⭐ 184 | 🐛 3 | 🌐 TypeScript | 📅 2025-04-27
 * oatpp-mcp — <https://github.com/oatpp/oatpp-mcp> ⭐ 51 | 🐛 7 | 🌐 C++ | 📅 2024-12-13
 * MCP Plexus — <https://github.com/super-i-tech/mcp_plexus> ⭐ 32 | 🐛 0 | 🌐 Python | 📅 2025-06-09
@@ -705,4 +705,4 @@ If this project is helpful for you, please cite:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
